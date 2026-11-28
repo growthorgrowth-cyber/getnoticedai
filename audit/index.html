@@ -165,6 +165,15 @@
       line-height: 1.55;
     }
     .fallback.is-visible { display: block; }
+    .audit-shell.frame-failed .audit-frame-wrap { display: none; }
+    .audit-shell.frame-failed .fallback { margin-top: 0; text-align: center; }
+    .frame-help {
+      margin: 0 0 10px;
+      color: var(--muted);
+      font-size: .88rem;
+      text-align: right;
+    }
+    .frame-help a { color: var(--primary); }
     .fallback .button {
       margin-top: 12px;
       color: #061b17;
@@ -225,7 +234,8 @@
     <a class="button" href="https://audit.app.getnoticedai.com/light-audit/search" target="_blank" rel="noopener">Start Audit</a>
   </section>
 
-  <section class="audit-shell" aria-label="Get Noticed AI audit tool">
+  <section class="audit-shell" id="audit-shell" aria-label="Get Noticed AI audit tool">
+    <p class="frame-help">Audit not showing below? <a href="https://audit.app.getnoticedai.com/light-audit/search" target="_blank" rel="noopener">Open it in a new tab</a>.</p>
     <div class="audit-frame-wrap">
       <iframe
         id="audit-frame"
@@ -238,9 +248,9 @@
       </iframe>
     </div>
     <div class="fallback" id="audit-fallback" role="status">
-      The audit opened in a protected frame. Use the button below to continue in a new tab.
+      The audit tool could not load on this page in your browser. It runs the same way in its own tab.
       <br>
-      <a class="button" href="https://audit.app.getnoticedai.com/light-audit/search" target="_blank" rel="noopener">Start Audit</a>
+      <a class="button" href="https://audit.app.getnoticedai.com/light-audit/search" target="_blank" rel="noopener">Open the audit in a new tab</a>
     </div>
   </section>
 </main>
@@ -253,6 +263,7 @@
 <script>
   const auditFrame = document.getElementById('audit-frame');
   const fallback = document.getElementById('audit-fallback');
+  const auditShell = document.getElementById('audit-shell');
   let frameLoaded = false;
 
   auditFrame.addEventListener('load', () => {
@@ -266,7 +277,10 @@
   });
 
   window.setTimeout(() => {
-    if (!frameLoaded) fallback.classList.add('is-visible');
+    if (!frameLoaded) {
+      fallback.classList.add('is-visible');
+      auditShell.classList.add('frame-failed');
+    }
   }, 5000);
 </script>
 <script src="https://link.getnoticedai.com/js/external-tracking.js" data-tracking-id="tk_fe47b95ddb0b4430a78a80bbbcf0ce96"></script>
