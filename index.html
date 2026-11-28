@@ -508,7 +508,7 @@ src="https://www.facebook.com/tr?id=151296705452066&ev=PageView&noscript=1"
   <div class="wrap stats-grid" style="padding:2.5rem 1.25rem">
     <div><p class="stat-num">24/7</p><p class="stat-label">Fully automated</p></div>
     <div><p class="stat-num">62+</p><p class="stat-label">Directories, Authority and up</p></div>
-    <div><p class="stat-num">6+</p><p class="stat-label">AI platforms covered, Authority and up</p></div>
+    <div><p class="stat-num">3</p><p class="stat-label">AI platforms covered, Authority and up</p></div>
     <div><p class="stat-num">90-day</p><p class="stat-label">Visibility guarantee</p></div>
   </div>
 </section>
@@ -1136,7 +1136,7 @@ src="https://www.facebook.com/tr?id=151296705452066&ev=PageView&noscript=1"
       var target;
       try { target = new URL(rawHref, window.location.href); } catch (_) { return; }
       var placement = analyticsValue(link.getAttribute("data-command-entry") || link.id || link.className || link.textContent.trim());
-      var destinationType = target.hostname === "link.getnoticedai.com" ? "payment" : (target.hostname === "audit.app.getnoticedai.com" || /^\/audit(\.html)?\/?$/.test(target.pathname)) ? "audit" : target.origin === window.location.origin ? "internal" : "external";
+      var destinationType = target.hostname === "link.getnoticedai.com" ? "payment" : (/^\/audit(\.html)?\/?$/.test(target.pathname)) ? "audit" : target.origin === window.location.origin ? "internal" : "external";
       if (link.classList.contains("plan-cta")) {
         var plan = link.closest(".plan");
         var planName = plan && plan.querySelector("h3") ? plan.querySelector("h3").textContent.trim().toLowerCase() : "unknown";
@@ -1147,7 +1147,7 @@ src="https://www.facebook.com/tr?id=151296705452066&ev=PageView&noscript=1"
         if (destinationType === "payment") pushUnifiedEvent("checkout_start", pricingDetails);
         return;
       }
-      if (target.hostname === "audit.app.getnoticedai.com" || /^\/audit(\.html)?\/?$/.test(target.pathname)) {
+      if (/^\/audit(\.html)?\/?$/.test(target.pathname)) {
         pushUnifiedEvent("audit_click", { placement: placement, destination_type: destinationType });
       } else if (target.pathname.indexOf("/command/") === 0) {
         if (!link.hasAttribute("data-command-entry")) pushUnifiedEvent("command_entry_click", { placement: placement, destination_type: destinationType });

@@ -38,7 +38,7 @@
     var link=event.target.closest('a[href]'); if(!link) return;
     var target; try{ target=new URL(link.getAttribute('href')||'',location.href); }catch(_){ return; }
     var placement=clean(link.id||link.className||link.textContent.trim());
-    var destinationType=(target.hostname==='audit.app.getnoticedai.com'||/^\/audit(\.html)?\/?$/.test(target.pathname))?'audit':(target.hostname==='link.getnoticedai.com'?'payment':(target.origin===location.origin?'internal':'external'));
+    var destinationType=(/^\/audit(\.html)?\/?$/.test(target.pathname))?'audit':(target.hostname==='link.getnoticedai.com'?'payment':(target.origin===location.origin?'internal':'external'));
 
     if (target.hostname==='link.getnoticedai.com' && target.pathname.indexOf('/payment-link/')===0){
       var planEl=link.closest('.plan');
@@ -48,7 +48,7 @@
       push('initiate_checkout',{plan:planName,value:value,placement:placement,destination_type:destinationType});
       return;
     }
-    if (target.hostname==='audit.app.getnoticedai.com' || /^\/audit(\.html)?\/?$/.test(target.pathname)){
+    if (/^\/audit(\.html)?\/?$/.test(target.pathname)){
       metaTrack('Lead',{content_name:'audit_click',content_category:'lead_magnet'});
       push('audit_click',{placement:placement,destination_type:destinationType});
       return;
