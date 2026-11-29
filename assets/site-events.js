@@ -28,9 +28,6 @@
     try{ if (typeof window.fbq==='function') window.fbq('trackCustom', eventName, params||{}); }catch(_){}
   }
   // Key page views for ads optimization
-  if (/^\/audit(\/|\.html)?$/.test(location.pathname) || location.pathname.indexOf('/audit/')===0){
-    metaTrack('ViewContent',{content_name:'free_audit',content_category:'lead_magnet'});
-  }
   if (location.pathname.indexOf('/local-seo-for-')===0){
     metaTrack('ViewContent',{content_name:clean(location.pathname),content_category:'industry_landing'});
   }
@@ -38,7 +35,7 @@
     var link=event.target.closest('a[href]'); if(!link) return;
     var target; try{ target=new URL(link.getAttribute('href')||'',location.href); }catch(_){ return; }
     var placement=clean(link.id||link.className||link.textContent.trim());
-    var destinationType=(/^\/audit(\.html)?\/?$/.test(target.pathname))?'audit':(target.hostname==='link.getnoticedai.com'?'payment':(target.origin===location.origin?'internal':'external'));
+    var destinationType=(target.hostname==='link.getnoticedai.com'?'payment':(target.origin===location.origin?'internal':'external'));
 
     if (target.hostname==='link.getnoticedai.com' && target.pathname.indexOf('/payment-link/')===0){
       var planEl=link.closest('.plan');
@@ -46,11 +43,6 @@
       var planName=planEl ? clean((planEl.querySelector('h3')||{}).textContent||'plan') : 'plan';
       metaTrack('InitiateCheckout',{content_name:planName,content_category:'subscription',currency:'USD',value:value,content_type:'product'});
       push('initiate_checkout',{plan:planName,value:value,placement:placement,destination_type:destinationType});
-      return;
-    }
-    if (/^\/audit(\.html)?\/?$/.test(target.pathname)){
-      metaTrack('Lead',{content_name:'audit_click',content_category:'lead_magnet'});
-      push('audit_click',{placement:placement,destination_type:destinationType});
       return;
     }
     if (target.pathname.indexOf('/command/')===0){
