@@ -5,12 +5,12 @@
 ## Primary pages
 
 - [Get Noticed AI home](https://getnoticedai.com/): Product overview, features, citations, and pricing.
-- [Free visibility audit](https://getnoticedai.com/audit/): Request a review of local search visibility.
+- [Contact](https://getnoticedai.com/#contact): Get in touch about local search visibility.
 - [Local SEO for plumbers](https://getnoticedai.com/local-seo-for-plumbers/): Local-search workflow for plumbing companies.
 - [Local SEO for roofers](https://getnoticedai.com/local-seo-for-roofers/): Local-search workflow for roofing companies.
 - [Local SEO for med spas](https://getnoticedai.com/local-seo-for-med-spas/): Local-search workflow for medical spas.
 - [Local SEO and AI visibility guides](https://getnoticedai.com/blog/): Practical educational resources.
-- [Local Visibility Readiness Checklist](https://getnoticedai.com/blog/local-visibility-readiness-checklist.html): A practical self-audit for Google Business Profile quality, citations, review workflows, service pages, and answer-ready content.
+- [Local Visibility Readiness Checklist](https://getnoticedai.com/blog/local-visibility-readiness-checklist.html): A practical self-check for Google Business Profile quality, citations, review workflows, service pages, and answer-ready content.
 
 ## Service notes
 
