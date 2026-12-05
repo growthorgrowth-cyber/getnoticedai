@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Get Noticed AI | More Local Customers, Less Time on Marketing</title>
+<title>Get Noticed AI | Turn Local Searches Into Paying Customers</title>
 <meta name="description" content="Done-for-you Google Business Profile management that helps local businesses win more customers from Google Maps and AI search while spending less time on marketing, backed by a 90-day visibility guarantee." />
 <meta name="theme-color" content="#0e6b5b" />
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
@@ -282,13 +282,23 @@
   .how-card h3 { margin-top: 0.75rem; font-size: 1.125rem; }
   .how-card p { margin-top: 0.6rem; color: var(--ink-soft); }
 
-  /* ---- mid-page contact band (green) ---- */
-  .cta-band { background: var(--pine); color: #fff; }
-  .cta-band-grid { display: grid; gap: 2rem; align-items: center; padding: 4rem 1.25rem; }
-  @media (min-width: 64rem) { .cta-band-grid { grid-template-columns: 1fr 1fr; } }
-  .cta-band h2 { font-size: clamp(1.75rem, 3.2vw, 2.4rem); font-weight: 700; line-height: 1.15; }
-  .cta-band p { margin-top: 1rem; color: rgba(255,255,255,.85); font-size: 1.125rem; }
-
+  /* ---- revenue calculator ---- */
+  .revenue-section { background: var(--mint-soft); }
+  #revenue-calculator, #contact, #talk, #pricing { scroll-margin-top: 5rem; }
+  .revenue-grid { display: grid; gap: 1px; margin: 2.5rem auto 0; max-width: 62rem; overflow: hidden; border: 1px solid var(--line); border-radius: 1.5rem; background: var(--line); }
+  @media (min-width: 56rem) { .revenue-grid { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); } }
+  .revenue-inputs, .revenue-result { min-width: 0; padding: clamp(1.25rem, 4vw, 2.25rem); }
+  .revenue-inputs { display: grid; gap: 1.25rem; background: var(--card); align-content: start; }
+  @media (min-width: 36rem) { .revenue-inputs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .revenue-inputs .full { grid-column: 1 / -1; }
+  .revenue-result { background: var(--pine-deep); color: #fff; }
+  .revenue-result .field-label { color: #fff; }
+  .revenue-result .total { display: block; margin-top: 0.3rem; font: 800 clamp(1.8rem, 4vw, 2.8rem)/1.15 "Sora", sans-serif; overflow-wrap: anywhere; }
+  .revenue-result dl { display: grid; gap: 0.85rem; margin: 1.25rem 0; }
+  .revenue-result dl div { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.25rem 0.8rem; border-top: 1px solid rgba(255,255,255,.24); padding-top: 0.65rem; }
+  .revenue-result dt, .revenue-result p { font-size: 0.875rem; color: #e2f1ea; }
+  .revenue-result dd { font-weight: 800; overflow-wrap: anywhere; }
+  .revenue-result .btn-white { margin-top: 1.25rem; }
   /* ---- pricing ---- */
   .billing-toggle { display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin-top: 2rem; }
   .toggle-label { font-size: 0.875rem; font-weight: 600; }
@@ -309,9 +319,6 @@
   .plan h3 { font-size: 1.125rem; }
   .plan .tag { margin-top: 0.25rem; font-size: 0.875rem; color: var(--ink-soft); }
   .price-row { display: flex; align-items: baseline; gap: 0.25rem; margin-top: 1.25rem; }
-  .sms-consent { display: flex; gap: 0.6rem; align-items: flex-start; margin-top: 1.25rem; font-size: 0.8rem; line-height: 1.45; color: var(--ink-soft); cursor: pointer; }
-  .sms-consent input { margin-top: 0.2rem; width: 1rem; height: 1rem; flex: 0 0 auto; accent-color: var(--pine); }
-  .sms-consent a { color: var(--pine); text-decoration: underline; }
   .setup-note { margin-top: 0.35rem; color: var(--ink-soft); font-size: 0.875rem; font-weight: 700; }
   .price { font-family: "Sora", sans-serif; font-weight: 800; font-size: 2.25rem; letter-spacing: -0.03em; color: var(--pine-deep); }
   .price-per { color: var(--ink-soft); }
@@ -326,22 +333,6 @@
   .guarantee-panel { margin: 2rem auto 0; max-width: 54rem; border: 1px solid rgba(11,63,56,.18); border-radius: 1.25rem; background: var(--mint-soft); padding: 1.5rem; text-align: center; }
   .guarantee-panel h3 { font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--pine); }
   .guarantee-panel p { color: var(--ink-soft); margin-inline: auto; max-width: 42rem; }
-
-  /* ---- contact ---- */
-  .contact-wrap { background: var(--paper-2); border-top: 1px solid var(--line); }
-  .contact-grid { display: grid; gap: 2.5rem; padding: 4.5rem 1.25rem; }
-  @media (min-width: 64rem) { .contact-grid { grid-template-columns: 1fr 1.2fr; } }
-  .contact-cards { display: grid; gap: 1rem; margin-top: 2rem; }
-  .contact-card { display: flex; align-items: center; gap: 0.75rem; border: 1px solid var(--line); border-radius: 1rem; background: #fff; padding: 1rem; }
-  .contact-card:hover { border-color: var(--pine); }
-  .contact-card .ico { width: 2.75rem; height: 2.75rem; border-radius: 0.75rem; background: var(--mint-soft); color: var(--pine); display: grid; place-items: center; font-size: 1.25rem; }
-  .contact-card .lbl { font-size: 0.8125rem; color: var(--ink-faint); }
-  .contact-card .val { font-family: "Sora", sans-serif; font-weight: 700; font-size: 1.125rem; }
-  .form-card { border-radius: 1.5rem; border: 1px solid var(--line); background: #fff; padding: 1.75rem; box-shadow: 0 1px 2px rgba(23,33,29,.05), 0 10px 30px -12px rgba(23,33,29,.18); }
-  @media (min-width: 48rem) { .form-card { padding: 2.25rem; } }
-  .form-grid { display: grid; gap: 1.25rem; }
-  @media (min-width: 48rem) { .form-grid { grid-template-columns: 1fr 1fr; } }
-  .form-grid .full { grid-column: 1 / -1; }
 
   /* ---- faq ---- */
   .faq-list { max-width: 44rem; margin: 2.5rem auto 0; display: grid; gap: 0.75rem; }
@@ -454,7 +445,7 @@ src="https://www.facebook.com/tr?id=151296705452066&ev=PageView&noscript=1"
     <a href="partner.html">Partner program</a>
   </nav>
   <div class="nav-cta">
-    <a href="#contact" class="btn-text">Contact</a>
+    <a href="#revenue-calculator" class="btn-text">Calculator</a>
     <a href="/command/" class="nav-command-mobile" data-command-entry="mobile-nav">Command</a>
     <a href="#pricing" class="btn-cta" style="padding:0.5rem 1rem; font-size:0.875rem">Get started</a>
   </div>
@@ -466,12 +457,12 @@ src="https://www.facebook.com/tr?id=151296705452066&ev=PageView&noscript=1"
 <section class="hero" id="top">
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow">AI-powered local SEO</span>
-      <h1>More local customers. Less time on marketing.</h1>
-      <p class="lead">Nova runs your Google Business Profile 24/7 so local buyers find you on Google Maps and AI search: writing posts, replying to reviews, sending review requests, and tracking the visibility signals that help them choose you, without hiring an SEO team. Built for roofers, plumbers, med spas, contractors, and service businesses that need more booked work from local search.</p>
+      <span class="eyebrow">For local service businesses</span>
+      <h1>Turn more local searches into paying customers.</h1>
+      <p class="lead">Help nearby customers find and choose your business on Google Maps and AI search. Nova manages your Google profile, asks customers for reviews, and tracks your visibility while you run the business.</p>
       <div class="hero-ctas">
-        <a href="#contact" class="btn-cta">Get in touch</a>
-        <a href="#results" class="btn-ghost">See results &darr;</a>
+        <a href="#revenue-calculator" class="btn-cta">Calculate missed revenue</a>
+        <a href="#pricing" class="btn-ghost">See plans and pricing</a>
       </div>
       <div class="hero-bullets">
         <span><span class="tick">&#10003;</span> Done-for-you execution</span>
@@ -596,8 +587,8 @@ src="https://www.facebook.com/tr?id=151296705452066&ev=PageView&noscript=1"
   <div class="wrap nova-grid">
     <div>
       <span class="eyebrow">Meet Nova</span>
-      <h2>Your 24/7 local SEO agent, no salary, no meetings.</h2>
-      <p class="lead">Nova is an autonomous agent built for local businesses. It studies what ranks in your market, then does the work: writes and schedules posts, replies to reviews in your voice, and keeps your profile active around the clock. On Authority and up, it also builds citations.</p>
+      <h2>Give nearby customers more reasons to choose you.</h2>
+      <p class="lead">When someone finds you on Google, they want to see recent reviews, up-to-date services, and a business serving their area. Nova keeps your profile current and takes review follow-up off your list.</p>
       <ul>
         <li><span class="tick">&#10003;</span> Writes and publishes Google posts on schedule</li>
         <li><span class="tick">&#10003;</span> Replies to every review in your brand voice</li>
@@ -606,7 +597,7 @@ src="https://www.facebook.com/tr?id=151296705452066&ev=PageView&noscript=1"
         <li><span class="tick">&#10003;</span> Reports your rankings every month, no login required</li>
       </ul>
       <div class="nova-ctas">
-        <a href="#contact" class="btn-white">Get in touch</a>
+        <a href="#revenue-calculator" class="btn-white">Calculate missed revenue</a>
         <a href="#pricing" class="btn-text" style="color:var(--mint); border-color:currentColor">See pricing</a>
       </div>
     </div>
@@ -648,21 +639,56 @@ src="https://www.facebook.com/tr?id=151296705452066&ev=PageView&noscript=1"
     <div class="how-grid">
       <div class="how-card"><span class="n">01</span><h3>Connect your profile</h3><p>Tell Nova your business, keywords, and target cities. Connect your Google Business Profile. That is it.</p></div>
       <div class="how-card"><span class="n">02</span><h3>Nova learns your business</h3><p>Nova reads your reviews and website to match your voice, then builds a ranking plan for your market.</p></div>
-      <div class="how-card"><span class="n">03</span><h3>Rankings climb on autopilot</h3><p>Posts go out. Reviews get answered. On Authority and up, citations sync. You get monthly reports and do nothing.</p></div>
+      <div class="how-card"><span class="n">03</span><h3>See how your visibility changes</h3><p>Posts go out. Reviews get answered. On Authority and up, citations sync. You get monthly reports and do nothing.</p></div>
     </div>
   </div>
 </section>
 
-<!-- ==================== CONTACT BAND ==================== -->
-<section class="cta-band" id="talk">
-  <div class="wrap cta-band-grid">
-    <div>
-      <h2>Have a question about your local visibility?</h2>
-      <p>Send a message and we will help you choose the right plan. Or call or text (727) 270-9961.</p>
+<!-- ==================== REVENUE CALCULATOR ==================== -->
+<section class="section revenue-section" id="revenue-calculator" aria-labelledby="revenue-heading">
+  <div class="wrap">
+    <div class="sec-head" id="contact">
+      <h2 id="revenue-heading">How much revenue are you leaving on the table?</h2>
+      <p class="sub">Use your lead volume, close rates, and average job value to see what closing more of your existing leads would be worth.</p>
     </div>
-    <div>
-      <a href="#contact" class="btn-white" style="display:inline-flex;width:100%;justify-content:center">Get in touch</a>
-      <p class="form-note" style="color:rgba(255,255,255,.7);margin-top:1rem">Use the contact form below, or call (727) 270-9961.</p>
+    <div class="revenue-grid" id="talk">
+      <div class="revenue-inputs ph-no-capture" id="revenue-inputs" role="group" aria-label="Revenue calculator inputs">
+        <p class="full">Start with the example or enter your own numbers. No email required.</p>
+        <div>
+          <label class="field-label" for="revenue-leads">Monthly inbound leads</label>
+          <input class="field-input" id="revenue-leads" type="number" inputmode="numeric" min="0" max="1000000" step="1" value="40" required />
+        </div>
+        <div>
+          <label class="field-label" for="revenue-job-value">Average sale or job value ($)</label>
+          <input class="field-input" id="revenue-job-value" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="2500" required />
+        </div>
+        <div>
+          <label class="field-label" for="revenue-current-rate">Current close rate (%)</label>
+          <input class="field-input" id="revenue-current-rate" type="number" inputmode="decimal" min="0" max="100" step="any" value="20" required />
+        </div>
+        <div>
+          <label class="field-label" for="revenue-target-rate">Target close rate (%)</label>
+          <input class="field-input" id="revenue-target-rate" type="number" inputmode="decimal" min="0" max="100" step="any" value="35" required />
+        </div>
+        <div>
+          <label class="field-label" for="revenue-margin">Margin after direct job costs (%)</label>
+          <input class="field-input" id="revenue-margin" type="number" inputmode="decimal" min="0" max="100" step="any" value="40" required />
+        </div>
+      </div>
+      <div class="revenue-result">
+        <div class="ph-no-capture" role="status" aria-atomic="true">
+          <span class="field-label">Potential extra monthly revenue</span>
+          <strong class="total" id="revenue-monthly">$15,000</strong>
+          <dl>
+            <div><dt>Extra customers per month</dt><dd id="revenue-customers">6</dd></div>
+            <div><dt>Potential extra annual revenue</dt><dd id="revenue-annual">$180,000</dd></div>
+            <div><dt>Monthly contribution before plan fees</dt><dd id="revenue-contribution">$6,000</dd></div>
+          </dl>
+          <p id="revenue-feedback" hidden></p>
+        </div>
+        <p>Estimates use the close rate you enter and assume the same lead volume. Actual results vary.</p>
+        <a href="#pricing" class="btn-white" id="calculator-see-plans">See plans and pricing</a>
+      </div>
     </div>
   </div>
 </section>
@@ -671,9 +697,8 @@ src="https://www.facebook.com/tr?id=151296705452066&ev=PageView&noscript=1"
 <section class="section" id="pricing">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">Simple pricing</span>
-      <h2>Choose your level of local visibility support.</h2>
-      <p class="sub">Per Google Business Profile. Most service businesses need one extra booked job to cover the cost.</p>
+      <h2>Pick a plan and sign up online.</h2>
+      <p class="sub">Choose how much help you want getting found and chosen locally. Pricing is per Google Business Profile.</p>
     </div>
 
     <div class="billing-toggle">
@@ -689,7 +714,7 @@ src="https://www.facebook.com/tr?id=151296705452066&ev=PageView&noscript=1"
       <!-- Growth -->
       <div class="plan" data-monthly="497" data-yearly="414" data-cta-monthly="https://link.getnoticedai.com/payment-link/6a77228701f25252cc1b7bee" data-cta-yearly="https://link.getnoticedai.com/payment-link/6a834170c8cc9a2ce7268603">
         <h3>Growth</h3>
-        <p class="tag">Core Google Business Profile management</p>
+        <p class="tag">Keep your Google profile active and get more customer reviews.</p>
         <div class="price-row"><span class="price price-val">$497</span><span class="price-per">/mo</span></div>
         <p class="setup-note setup-monthly">+ $248.50 one-time setup. First payment: $745.50</p>
         <p class="year-note" data-yearnote>Billed yearly at $4,970/yr, 2 months free, no setup fee</p>
@@ -700,14 +725,14 @@ src="https://www.facebook.com/tr?id=151296705452066&ev=PageView&noscript=1"
           <li><span class="tick">&#10003;</span> Monthly ranking reports (10 keywords)</li>
           <li><span class="tick">&#10003;</span> 90-Day Visibility Guarantee</li>
         </ul>
-        <a href="https://link.getnoticedai.com/payment-link/6a77228701f25252cc1b7bee" class="btn-ghost btn plan-cta">Get started</a>
+        <a href="https://link.getnoticedai.com/payment-link/6a77228701f25252cc1b7bee" class="btn-ghost btn plan-cta">Start Growth</a>
       </div>
 
       <!-- Authority -->
       <div class="plan hot" data-monthly="697" data-yearly="581" data-cta-monthly="https://link.getnoticedai.com/payment-link/6a7722d001f25252cc1b7bef" data-cta-yearly="https://link.getnoticedai.com/payment-link/6a8341b773c7ff66b05e89fa">
         <span class="badge">Recommended</span>
         <h3>Authority</h3>
-        <p class="tag">Everything in Growth, plus authority signals</p>
+        <p class="tag">Get found in more places with directory listings, social posts, and AI visibility reports.</p>
         <div class="price-row"><span class="price price-val">$697</span><span class="price-per">/mo</span></div>
         <p class="setup-note setup-monthly">+ $348.50 one-time setup. First payment: $1,045.50</p>
         <p class="year-note" data-yearnote>Billed yearly at $6,970/yr, 2 months free, no setup fee</p>
@@ -721,14 +746,14 @@ src="https://www.facebook.com/tr?id=151296705452066&ev=PageView&noscript=1"
           <li><span class="tick">&#10003;</span> Priority support and onboarding</li>
           <li><span class="tick">&#10003;</span> 90-Day Visibility Guarantee</li>
         </ul>
-        <a href="https://link.getnoticedai.com/payment-link/6a7722d001f25252cc1b7bef" class="btn-cta btn plan-cta">Get started</a>
+        <a href="https://link.getnoticedai.com/payment-link/6a7722d001f25252cc1b7bef" class="btn-cta btn plan-cta">Start Authority</a>
       </div>
 
       <!-- Market Leader -->
       <div class="plan premium" data-monthly="1497" data-yearly="1247" data-cta-monthly="https://link.getnoticedai.com/payment-link/6aa1c4c0e9a073174b3b57cc" data-cta-yearly="https://link.getnoticedai.com/payment-link/6aa1c57bceb12d9fc1a8c05d">
         <span class="badge">Done for you</span>
         <h3>Market Leader</h3>
-        <p class="tag">Hands-on GBP growth for serious local operators</p>
+        <p class="tag">Get hands-on Google profile cleanup and a monthly plan based on your competitors.</p>
         <div class="price-row"><span class="price price-val">$1,497</span><span class="price-per">/mo</span></div>
         <p class="setup-note">+$1,500 one-time setup</p>
         <p class="setup-note setup-monthly">First payment: $2,997</p>
@@ -783,71 +808,6 @@ src="https://www.facebook.com/tr?id=151296705452066&ev=PageView&noscript=1"
       </a>
     </div>
     <div style="margin-top:2rem;text-align:center"><a class="btn-text" href="/resources/" data-track="home_resources_all">VIEW ALL RESOURCES →</a></div>
-  </div>
-</section>
-
-<!-- ==================== CONTACT ==================== -->
-<section class="contact-wrap" id="contact">
-  <div class="wrap contact-grid">
-    <div>
-      <div class="sec-head" style="text-align:left; margin:0">
-        <span class="eyebrow">Talk to a human</span>
-        <h2 style="text-align:left">Questions? We respond within a few hours.</h2>
-        <p class="sub" style="text-align:left">Prefer to talk? Call or text us directly, or drop a message and we will get right back to you.</p>
-      </div>
-      <div class="contact-cards">
-        <a class="contact-card" href="tel:+17272709961">
-          <span class="ico">&#9742;</span>
-          <span><span class="lbl">Call or text</span><br /><span class="val">(727) 270-9961</span></span>
-        </a>
-        <a class="contact-card" href="mailto:eric@getnoticedai.com">
-          <span class="ico">&#9993;</span>
-          <span><span class="lbl">Email us</span><br /><span class="val">eric@getnoticedai.com</span></span>
-        </a>
-      </div>
-    </div>
-
-    <!-- Wired to GHL "Lead Generation" form (KFjmKsZ679lmQ5Uec7Xh) -->
-    <form class="form-card" method="POST" action="https://services.leadconnectorhq.com/appengine/form/KFjmKsZ679lmQ5Uec7Xh">
-      <input type="hidden" name="formId" value="KFjmKsZ679lmQ5Uec7Xh" />
-      <div class="form-grid">
-        <div>
-          <label class="field-label" for="cf-name">Your name</label>
-          <input class="field-input" type="text" name="name" id="cf-name" placeholder="Alex Johnson" />
-        </div>
-        <div>
-          <label class="field-label" for="cf-email">Email</label>
-          <input class="field-input" type="email" name="email" id="cf-email" placeholder="you@yourbusiness.com" required />
-        </div>
-        <div>
-          <label class="field-label" for="cf-phone">Phone</label>
-          <input class="field-input" type="tel" name="phone" id="cf-phone" placeholder="(555) 123-4567" />
-        </div>
-        <div>
-          <label class="field-label" for="cf-type">Business type</label>
-          <select class="field-input" name="business_type" id="cf-type">
-            <option value="">Select one</option>
-            <option>Contractor / trades</option>
-            <option>Medical / wellness</option>
-            <option>Home services</option>
-            <option>Restaurant / hospitality</option>
-            <option>Retail</option>
-            <option>Legal / financial</option>
-            <option>Other</option>
-          </select>
-        </div>
-        <div class="full">
-          <label class="field-label" for="cf-msg">How can we help?</label>
-          <textarea class="field-input" name="message" id="cf-msg" rows="4" style="resize:vertical" placeholder="Tell us about your business and what you are trying to achieve."></textarea>
-        </div>
-      </div>
-      <label class="sms-consent" for="cf-sms">
-        <input type="checkbox" name="sms_consent" id="cf-sms" value="yes" />
-        <span>Optional: I agree to receive text messages from Get Noticed AI at the phone number above about my inquiry, account, and offers. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of purchase. See our <a href="/privacy.html">Privacy Policy</a> and <a href="/terms.html">Terms</a>.</span>
-      </label>
-      <button type="submit" class="btn-cta" style="width:100%; margin-top:1.5rem">Send message</button>
-      <p class="form-note" style="text-align:center">We only use your info to help you rank better. No spam, no reselling.</p>
-    </form>
   </div>
 </section>
 
@@ -916,8 +876,8 @@ src="https://www.facebook.com/tr?id=151296705452066&ev=PageView&noscript=1"
         <div class="faq-a">On Authority and Market Leader plans, Nova takes every Google post and repurposes it to Facebook, Instagram, and LinkedIn, and can create and publish YouTube videos, all on schedule. One system runs your Google profile and your social presence without extra effort.</div>
       </div>
       <div class="faq-item">
-        <button class="faq-q">Do you offer live support?<span class="faq-icon">+</span></button>
-        <div class="faq-a">Yes. Live chat is built in, and the team can do screen-share calls when needed. Instant AI answers handle common questions 24/7.</div>
+        <button class="faq-q">Do I need a sales call to sign up?<span class="faq-icon">+</span></button>
+        <div class="faq-a">Choose a plan and check out online. Then fill out your intake form and connect your Google Business Profile.</div>
       </div>
       <div class="faq-item">
         <button class="faq-q">Is there an affiliate program?<span class="faq-icon">+</span></button>
@@ -930,11 +890,10 @@ src="https://www.facebook.com/tr?id=151296705452066&ev=PageView&noscript=1"
 <!-- ==================== FINAL CTA ==================== -->
 <section class="final">
   <div class="final inner">
-    <h2>Ready to get noticed on Google Maps?</h2>
+    <h2>Ready to get found by more local customers?</h2>
     <p>Set up in 10 minutes. No long-term contracts. Cancel anytime, effective at the end of your paid period.</p>
     <div class="ctas">
-      <a href="#contact" class="btn-white">Get in touch</a>
-      <a href="tel:+17272709961" class="btn-text" style="color:var(--mint); border-color:currentColor">Or call (727) 270-9961</a>
+      <a href="#pricing" class="btn-white">Choose your plan</a>
     </div>
   </div>
 </section>
@@ -954,13 +913,13 @@ src="https://www.facebook.com/tr?id=151296705452066&ev=PageView&noscript=1"
       <a href="#nova">Meet Nova</a>
       <a href="/command/" data-command-entry="footer">Command</a>
       <a href="#pricing">Pricing</a>
-      <a href="#contact">Contact</a>
+      <a href="#revenue-calculator">Revenue calculator</a>
       <a href="/resources/">Resources</a>
       <a href="/privacy">Privacy</a>
       <a href="/terms">Terms</a>
       <a href="partner.html">Partner Program</a>
     </nav>
-    <p style="font-size:0.8125rem">No long-term contracts &#183; Cancel anytime, no partial refunds &#183; (727) 270-9961</p>
+    <p style="font-size:0.8125rem">Cancel anytime, effective at the end of your paid period</p>
   </div>
   <div class="foot-bar">
     &copy; <span id="year">2026</span> Get Noticed AI. All rights reserved.
@@ -998,6 +957,41 @@ src="https://www.facebook.com/tr?id=151296705452066&ev=PageView&noscript=1"
       yearly = !yearly;
       applyBilling();
     });
+
+    // --- revenue calculator ---
+    var revenueInputs = document.getElementById("revenue-inputs");
+    var revenueLeads = document.getElementById("revenue-leads");
+    var revenueJobValue = document.getElementById("revenue-job-value");
+    var revenueCurrentRate = document.getElementById("revenue-current-rate");
+    var revenueTargetRate = document.getElementById("revenue-target-rate");
+    var revenueMargin = document.getElementById("revenue-margin");
+    var revenueMonthly = document.getElementById("revenue-monthly");
+    var revenueAnnual = document.getElementById("revenue-annual");
+    var revenueCustomers = document.getElementById("revenue-customers");
+    var revenueContribution = document.getElementById("revenue-contribution");
+    var revenueFeedback = document.getElementById("revenue-feedback");
+    var revenueFields = [revenueLeads, revenueJobValue, revenueCurrentRate, revenueTargetRate, revenueMargin];
+    var dollars = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+    var customerCount = new Intl.NumberFormat("en-US", { maximumFractionDigits: 2 });
+
+    function updateRevenue() {
+      var valuesValid = revenueFields.every(function (field) { return field.validity.valid; });
+      var rateValid = revenueTargetRate.valueAsNumber >= revenueCurrentRate.valueAsNumber;
+      var showResults = valuesValid && rateValid;
+      var additionalCustomers = revenueLeads.valueAsNumber * (revenueTargetRate.valueAsNumber - revenueCurrentRate.valueAsNumber) / 100;
+      var monthlyRevenue = additionalCustomers * revenueJobValue.valueAsNumber;
+
+      revenueMonthly.textContent = showResults ? dollars.format(monthlyRevenue) : "—";
+      revenueAnnual.textContent = showResults ? dollars.format(monthlyRevenue * 12) : "—";
+      revenueCustomers.textContent = showResults ? customerCount.format(additionalCustomers) : "—";
+      revenueContribution.textContent = showResults ? dollars.format(monthlyRevenue * revenueMargin.valueAsNumber / 100) : "—";
+      revenueFeedback.hidden = showResults;
+      revenueFeedback.textContent = valuesValid
+        ? "Enter a target close rate at or above your current close rate."
+        : "Enter a valid number in each field. Rates and margin range from 0% to 100%.";
+    }
+    revenueInputs.addEventListener("input", updateRevenue);
+    updateRevenue();
 
     // --- before/after slider ---
     var wrap = document.getElementById("sliderWrap");
@@ -1147,6 +1141,8 @@ src="https://www.facebook.com/tr?id=151296705452066&ev=PageView&noscript=1"
       }
       if (target.pathname.indexOf("/command/") === 0) {
         if (!link.hasAttribute("data-command-entry")) pushUnifiedEvent("command_entry_click", { placement: placement, destination_type: destinationType });
+      } else if (target.hash === "#revenue-calculator" && target.pathname === window.location.pathname) {
+        pushUnifiedEvent("revenue_calculator_click", { placement: placement, destination_type: destinationType });
       } else if (target.hash === "#pricing") {
         pushUnifiedEvent("pricing_click", { plan: "unspecified", billing: "unspecified", placement: placement, destination_type: destinationType });
         pushUnifiedEvent("nova_click", { plan: "unspecified", billing: "unspecified", placement: placement, destination_type: destinationType });
@@ -1172,9 +1168,6 @@ gnaLater(function() {
   e.parentNode.insertBefore(t, e)
 });
 </script>
-
-<!-- GHL Chat Widget -->
-<script>gnaLater(function(){gnaScript("https://widgets.leadconnectorhq.com/loader.js",{"data-resources-url":"https://widgets.leadconnectorhq.com/chat-widget/loader.js","data-widget-id":"6a7717cb6d7a5e86d21c3b55"})});</script>
 
 <!-- Get Noticed AI CRM external tracking -->
 <script>gnaLater(function(){gnaScript("https://link.getnoticedai.com/js/external-tracking.js",{"data-tracking-id":"tk_fe47b95ddb0b4430a78a80bbbcf0ce96"})});</script>
