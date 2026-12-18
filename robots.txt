@@ -1,3 +1,71 @@
+# Get Noticed AI - AI search and web crawler policy
+# Public pages are open to search and AI answer engines.
+# Private audit report folders under /r/ are disallowed for all crawlers.
+
+User-agent: GPTBot
+Allow: /
+Disallow: /r/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /r/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /r/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /r/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /r/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /r/
+
+User-agent: Claude-Web
+Allow: /
+Disallow: /r/
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /r/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /r/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /r/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /r/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /r/
+
+User-agent: CCBot
+Allow: /
+Disallow: /r/
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /r/
+
+User-agent: xAI
+Allow: /
+Disallow: /r/
+
+User-agent: Grok
+Allow: /
+Disallow: /r/
+
 User-agent: *
 Allow: /
 Disallow: /r/

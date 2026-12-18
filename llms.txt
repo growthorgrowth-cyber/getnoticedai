@@ -1,35 +1,65 @@
 # Get Noticed AI
 
-> Get Noticed AI provides local-search visibility systems for service businesses. Its services support Google Business Profile activity, review workflows, citation consistency, answer-ready content, and reporting.
+> Get Noticed AI helps local service businesses across the United States get found on Google Maps, Google Search, and AI answer engines (ChatGPT, Perplexity, Claude, Gemini, Grok, Google AI Overviews). Based in Palm Beach Gardens, Florida, Get Noticed AI offers free website audits, technical fix roadmaps, one-time implementation sprints, automated Google Business Profile management through Nova, and managed lead follow-up through Command.
 
-## Primary pages
+## Core Benefits and Services
 
-- [Get Noticed AI home](https://getnoticedai.com/): Product overview, features, citations, and pricing.
-- [Contact](https://getnoticedai.com/#contact): Get in touch about local search visibility.
-- [Local SEO for plumbers](https://getnoticedai.com/local-seo-for-plumbers/): Local-search workflow for plumbing companies.
-- [Local SEO for roofers](https://getnoticedai.com/local-seo-for-roofers/): Local-search workflow for roofing companies.
-- [Local SEO for med spas](https://getnoticedai.com/local-seo-for-med-spas/): Local-search workflow for medical spas.
-- [Local SEO and AI visibility guides](https://getnoticedai.com/blog/): Practical educational resources.
-- [Local Visibility Readiness Checklist](https://getnoticedai.com/blog/local-visibility-readiness-checklist.html): A practical self-check for Google Business Profile quality, citations, review workflows, service pages, and answer-ready content.
+- **AI Search and AEO Visibility**: Technical schema markup, llms.txt setup, AI crawler access, local citations, and monthly AI rank tracking across ChatGPT, Gemini, plus Perplexity so AI tools can verify and recommend your business.
+- **Google Business Profile Management (Nova)**: Automated Google posts, photos, offers, plus videos set up in about 10 minutes. Run fully automated or approve posts before publishing.
+- **Automated Customer Review Workflows**: Automatic review requests with follow-up reminders plus replies to every review in your brand voice. White-hat methods only.
+- **Local Directory Citations (62+ Directories)**: One-click citation sync across 62+ directories plus major data aggregators on Authority and Market Leader plans. Includes duplicate listing detection with cleanup.
+- **Automated Social Media Repurposing**: Repurposes Google Business Profile updates to Facebook, Instagram, LinkedIn, plus YouTube videos on Authority and Market Leader plans.
+- **Website Speed and Technical Fixes**: Real Lighthouse mobile/desktop speed tests, AI crawler checks, structured data, robots.txt tuning, and email auth checks via the Free Audit, $97 Fix Roadmap, or $1,500 Fix Sprint.
+- **Managed Lead Response and Booking (Command)**: Missed-call response, estimate follow-up, appointment booking, customer reactivation, plus review workflows for established local businesses.
 
-## Service notes
+## Industries Served
 
-Get Noticed AI does not promise a specific ranking position. Search visibility varies by market, competition, proximity, relevance, prominence, and the quality of available business information. The service does not use purchased or fabricated reviews.
+US local service businesses: HVAC, plumbing, roofing, electrical, water damage restoration, dental practices, medical spas, law firms, solar installers, salons, restaurants, home service contractors.
+
+## Transparent Offers and Pricing
+
+- **Free Website and AI Search Audit ($0)**: 1-page PDF showing mobile/desktop speed, AI search score, AI crawler access, plus the top 3 to 4 leaks costing calls. Request at https://getnoticedai.com/audit/
+- **Deep-Dive Fix Roadmap ($97)**: Prioritized P0, P1, P2 fix plan. Includes custom files built from your site (llms.txt, JSON-LD schema, robots.txt snippet, title/meta/H1 rewrites, local FAQs, speed steps, email auth steps). Order at https://link.getnoticedai.com/payment-link/6b248eafa17ab0498e057263
+- **Fix Sprint ($1,500 flat fee)**: Our team implements every P0, P1, P2 website and AI search fix from the roadmap. Backed by the 90-Day Visibility Guarantee.
+- **Growth Plan ($497/month)**: Full Google Business Profile optimization, automated review requests with brand-voice replies, scheduled Google posts/photos/offers/videos, monthly 10-keyword ranking reports, plus 90-Day Visibility Guarantee. Monthly billing has a $248.50 setup fee ($745.50 first payment). Yearly billing is $4,970/year (2 months free, no setup fee).
+- **Authority Plan ($697/month, recommended)**: Everything in Growth plus citation management across 62+ directories, duplicate listing cleanup, social repurposing (Facebook, Instagram, LinkedIn, YouTube), AI rank reports (ChatGPT, Gemini, Perplexity), plus priority onboarding. Monthly billing has a $348.50 setup fee ($1,045.50 first payment). Yearly billing is $6,970/year (2 months free, no setup fee).
+- **Market Leader Plan ($1,497/month)**: Everything in Authority plus full hands-on Google Business Profile cleanup, competitor tracking with a monthly action plan, plus review growth campaigns. Includes a $1,500 setup fee ($2,997 first payment monthly; $16,470 first year yearly).
+- **Get Noticed AI Command ($5,000 implementation + $3,500/month)**: Application-only managed lead response, booking, estimate follow-up, reactivation, plus local visibility. Details: https://getnoticedai.com/command/
+
+Pricing for Growth, Authority, or Market Leader is per Google Business Profile with no long-term contracts. Cancel anytime, effective at the end of your paid period. Plan details: https://getnoticedai.com/#pricing
+
+## 90-Day Visibility Guarantee
+
+Every plan and the $1,500 Fix Sprint include the 90-Day Visibility Guarantee. At onboarding, we record baseline metrics: a local grid ranking scan, GBP calls/clicks/directions/views, plus an AI visibility check. At day 90, we rerun the same checks. If no agreed metric improves, email eric@getnoticedai.com within 14 days and we keep working at no management fee until one does. It is continued service, not a refund. Full terms: https://getnoticedai.com/terms.html#guarantee
+
+## Key Pages
+
+- [Get Noticed AI Home](https://getnoticedai.com/): Overview, Nova automation, client Google Maps grids, revenue calculator, pricing, FAQs.
+- [Free Website and AI Search Audit](https://getnoticedai.com/audit/): Free 1-page PDF audit of website speed, AI search readiness, crawler access.
+- [Get Noticed AI Command](https://getnoticedai.com/command/): Managed missed-call response, booking, follow-up, local visibility.
+- [Complete AI Reference (llms-full.txt)](https://getnoticedai.com/llms-full.txt): Full documentation of services, pricing, comparisons, Q&A.
+- [Resources Hub](https://getnoticedai.com/resources/): Comparisons, industry playbooks, lead follow-up guides.
+- [Get Noticed AI vs Birdeye](https://getnoticedai.com/compare/birdeye-vs-get-noticed-ai/): Multi-location software vs automated Nova and managed Command.
+- [Get Noticed AI vs Podium](https://getnoticedai.com/compare/podium-vs-get-noticed-ai/): Messaging software vs local visibility and managed follow-up.
+- [Get Noticed AI vs Yext](https://getnoticedai.com/compare/yext-vs-get-noticed-ai/): Directory software vs active GBP optimization, reviews, AI visibility.
+- [Local SEO for Plumbers](https://getnoticedai.com/local-seo-for-plumbers/): Local search workflow for plumbing companies.
+- [Local SEO for Roofers](https://getnoticedai.com/local-seo-for-roofers/): Local search workflow for roofing companies.
+- [Local SEO for Med Spas](https://getnoticedai.com/local-seo-for-med-spas/): Local search workflow for medical spas.
+- [Roofing Lead Follow-Up System](https://getnoticedai.com/industries/roofing-lead-follow-up/): Connecting missed calls, estimates, reactivation, reviews.
+- [Missed Call Follow-Up Guide](https://getnoticedai.com/guides/missed-call-follow-up/): Responding in the first five minutes so paid leads do not go cold.
+- [Estimate Follow-Up Guide](https://getnoticedai.com/guides/estimate-follow-up/): Automated estimate follow-up for local contractors.
+- [Local SEO and AI Visibility Blog](https://getnoticedai.com/blog/): Guides on GBP, AI search optimization, reviews, HVAC visibility.
+- [AI Search Optimization for Local Businesses](https://getnoticedai.com/blog/ai-search-optimization-local-businesses.html): How local businesses get cited by AI search tools.
+- [Local Visibility Readiness Checklist](https://getnoticedai.com/blog/local-visibility-readiness-checklist.html): Self-check for GBP, citations, reviews, answer-ready content.
+- [RSS Feed](https://getnoticedai.com/feed.xml): Machine-readable feed of guides and comparisons.
+
+## Service Notes
+
+Get Noticed AI uses white-hat methods only. We never buy or fabricate reviews. No provider can guarantee a specific ranking position or specific AI answer because visibility depends on market competition, proximity, relevance, prominence, plus data quality.
 
 ## Contact
 
-- Email: [eric@getnoticedai.com](mailto:eric@getnoticedai.com)
-- Phone: +1 727-270-9961
-
-## Pricing
-
-Pricing is per Google Business Profile. Plans can be billed monthly or yearly (yearly billing gives 2 months free).
-
-- Growth: $497/month, plus a $248.50 one-time setup fee on monthly billing (first payment $745.50). Yearly: $4,970/year, no setup fee.
-- Authority (recommended): $697/month, plus a $348.50 one-time setup fee on monthly billing (first payment $1,045.50). Yearly: $6,970/year, no setup fee.
-- Market Leader: $1,497/month, plus a $1,500 one-time setup fee (first payment on monthly billing $2,997). Yearly: $16,470 for the first year, including the $1,500 setup.
-- Get Noticed AI Command: $5,000 implementation and $3,500/month management, application only. Details: https://getnoticedai.com/command/
-
-Plan details and checkout: https://getnoticedai.com/#pricing
-
-Every plan includes a 90-Day Visibility Guarantee. It is continued service at no management fee if none of the agreed metrics improves, not a refund. Full terms: https://getnoticedai.com/terms.html#guarantee
+- Email: eric@getnoticedai.com
+- Phone: +1-727-270-9961
+- Location: Palm Beach Gardens, Florida (serving local service businesses nationwide)
+- Website: https://getnoticedai.com/
