@@ -45,6 +45,12 @@ Every plan and the $1,500 Fix Sprint include the 90-Day Visibility Guarantee. At
 - [Local SEO for Plumbers](https://getnoticedai.com/local-seo-for-plumbers/): Local search workflow for plumbing companies.
 - [Local SEO for Roofers](https://getnoticedai.com/local-seo-for-roofers/): Local search workflow for roofing companies.
 - [Local SEO for Med Spas](https://getnoticedai.com/local-seo-for-med-spas/): Local search workflow for medical spas.
+- [Industries Hub](https://getnoticedai.com/industries/): Index of industry guides for Google Maps and AI search visibility.
+- [HVAC SEO and AI Search Visibility](https://getnoticedai.com/local-seo-for-hvac/): How HVAC companies get found on Google Maps, Google Search, and AI assistants.
+- [Electrician SEO and AI Search Visibility](https://getnoticedai.com/local-seo-for-electricians/): How electrical contractors get found on Google Maps, Google Search, and AI assistants.
+- [Dental Practice SEO and AI Search Visibility](https://getnoticedai.com/local-seo-for-dentists/): How dental practices get found on Google Maps, Google Search, and AI assistants.
+- [Landscaping Company SEO and AI Search Visibility](https://getnoticedai.com/local-seo-for-landscapers/): How landscaping companies get found on Google Maps, Google Search, and AI assistants.
+- [Tree Service SEO and AI Search Visibility](https://getnoticedai.com/local-seo-for-tree-service/): How tree service companies get found on Google Maps, Google Search, and AI assistants.
 - [Roofing Lead Follow-Up System](https://getnoticedai.com/industries/roofing-lead-follow-up/): Connecting missed calls, estimates, reactivation, reviews.
 - [Missed Call Follow-Up Guide](https://getnoticedai.com/guides/missed-call-follow-up/): Responding in the first five minutes so paid leads do not go cold.
 - [Estimate Follow-Up Guide](https://getnoticedai.com/guides/estimate-follow-up/): Automated estimate follow-up for local contractors.
