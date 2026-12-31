@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Free Website and AI Search Audit | Get Noticed AI</title>
-<meta name="description" content="Free 1-page audit of your website: mobile and desktop speed, AI search score, AI crawler access, and the top leaks costing you calls. Emailed as a PDF." />
+<title>Free Google Maps Visibility Audit | Get Noticed AI</title>
+<meta name="description" content="See where you're losing calls on Google. Free audit of where you rank on Google Maps vs competitors, your review gap, and Google Business Profile gaps. Emailed in 2 to 4 hours." />
 <meta name="robots" content="index,follow,max-image-preview:large" />
 <link rel="canonical" href="https://getnoticedai.com/audit/" />
 <link rel="alternate" type="application/rss+xml" title="Get Noticed AI Guides and Resources" href="https://getnoticedai.com/feed.xml" />
@@ -12,8 +12,8 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Get Noticed AI" />
-<meta property="og:title" content="Free Website and AI Search Audit | Get Noticed AI" />
-<meta property="og:description" content="See what Google Maps and AI search see when customers look for you. Free 1-page PDF audit." />
+<meta property="og:title" content="Free Google Maps Visibility Audit | Get Noticed AI" />
+<meta property="og:description" content="The company getting your calls is not better than you. Google just shows them first. See where you're losing calls." />
 <meta property="og:url" content="https://getnoticedai.com/audit/" />
 <meta property="og:image" content="https://getnoticedai.com/facebook_cover.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
@@ -68,7 +68,7 @@
   .inside { margin-top:1.75rem; display:grid; gap:0.75rem; }
   @media (min-width:36rem) { .inside { grid-template-columns:1fr 1fr; } }
   .item { background:#fff; border:1px solid var(--line); border-radius:0.9rem; padding:1rem 1.05rem; }
-  .item h2 { font-size:0.98rem; font-weight:700; color:var(--pine-deep); }
+  .item h2, .item h3 { font-size:0.98rem; font-weight:700; color:var(--pine-deep); }
   .item p { margin-top:0.3rem; font-size:0.9rem; color:var(--ink-soft); }
   .btn-start { margin-top:1.25rem; display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 1.5rem; border-radius:999px; background:var(--pine); color:#fff; font-family:"Sora", sans-serif; font-weight:700; font-size:1rem; }
   .btn-start:hover { background:var(--pine-dark); }
@@ -104,6 +104,35 @@
   .foot-links a { display:inline-flex; align-items:center; min-height:44px; }
   .foot-links a:hover { color:#fff; }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+  /* Ad landing: short message, form right under it on phones */
+  .hero { padding:1.5rem 0 2.5rem; }
+  .hero h1 { font-size:clamp(1.7rem, 4.4vw, 3rem); }
+  .hero .lede { margin-top:0.75rem; }
+  .checks { margin-top:1rem; display:grid; gap:0.55rem; list-style:none; max-width:34rem; }
+  .checks li { position:relative; padding-left:1.7rem; font-size:0.98rem; font-weight:600; color:var(--ink); }
+  .checks li::before { content:""; position:absolute; left:0; top:0.32rem; width:1.05rem; height:1.05rem; border-radius:50%; background:var(--mint-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-6.5' fill='none' stroke='%230e6b5b' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/0.8rem no-repeat; }
+  .checks li strong { color:var(--pine-deep); }
+  .trust { margin-top:0.9rem; }
+  .also h2 { font-size:clamp(1.5rem, 2.8vw, 2rem); font-weight:700; text-align:center; }
+  .also .sub { margin:0.6rem auto 0; max-width:38rem; text-align:center; color:var(--ink-soft); }
+  .also { padding:3.5rem 0; }
+  .also .inside { max-width:52rem; margin-left:auto; margin-right:auto; }
+  @media (max-width:59.99rem) {
+    .hero { padding:0.9rem 0 1.75rem; }
+    .hero-grid { gap:1rem; }
+    .eyebrow { font-size:0.74rem; padding:0.25rem 0.7rem; }
+    .hero h1 { margin-top:0.55rem; font-size:1.5rem; line-height:1.14; }
+    .hero .lede { margin-top:0.45rem; font-size:1rem; }
+    .checks { margin-top:0.7rem; gap:0.4rem; }
+    .checks li { font-size:0.92rem; }
+    .trust { margin-top:0.6rem; font-size:0.85rem; }
+    .form-head { padding:0.85rem 1.1rem; }
+    .form-head h2 { font-size:1.15rem; }
+    .form-head p { font-size:0.86rem; margin-top:0.2rem; }
+  }
+  @media (max-width:59.99rem) and (max-height:700px) {
+    .hero h1 { font-size:1.38rem; }
+  }
 </style>
 <!-- Load third-party tags after first interaction or shortly after page load (keeps the page fast; queued events like PageView still fire) -->
 <script>
@@ -309,24 +338,21 @@ src="https://www.facebook.com/tr?id=151296705452066&ev=PageView&noscript=1"
 <main id="main">
   <section class="hero">
     <div class="wrap hero-grid">
-      <div>
-        <span class="eyebrow">Free website and AI search audit</span>
-        <h1>See what Google Maps and AI search see when customers look for you.</h1>
-        <p class="lede">Tell us your business and website. We run live speed, search and AI tests on your site and send you a 1-page PDF showing the leaks that cost you calls.</p>
-        <div class="eta"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="#0e6b5b" stroke-width="2"/><path d="M12 7v5l3 2" stroke="#0e6b5b" stroke-width="2" stroke-linecap="round"/></svg><span>Your free 1-page PDF audit arrives in your inbox within 2 to 4 hours.</span></div>
-        <a href="#request" class="btn-start">Start my free audit</a>
-        <div class="inside" aria-label="What is in the free audit">
-          <div class="item"><h2>Mobile and desktop speed</h2><p>Google Lighthouse scores for phones and computers, and how long your main content takes to show up.</p></div>
-          <div class="item"><h2>AI search score</h2><p>A score out of 100 for how easily ChatGPT, Gemini and Perplexity can quote your site.</p></div>
-          <div class="item"><h2>AI crawler check</h2><p>Whether GPTBot, ClaudeBot, PerplexityBot and OAI-SearchBot can read your homepage.</p></div>
-          <div class="item"><h2>Top 3 to 4 revenue leaks</h2><p>The problems most likely costing you calls, ranked and explained in plain English.</p></div>
-        </div>
-        <p class="trust">Free. No credit card. No sales call.</p>
+      <div class="hero-copy">
+        <span class="eyebrow">Free Google visibility audit</span>
+        <h1>The company getting your calls is not better than you. Google just shows them first.</h1>
+        <p class="lede">See where you're losing calls. Your free audit shows:</p>
+        <ul class="checks" aria-label="What your free audit shows">
+          <li><strong>Where you rank on Google Maps</strong> compared with the competitors showing above you</li>
+          <li><strong>Your review gap:</strong> your review count and star rating next to the top 3</li>
+          <li><strong>Google Business Profile gaps</strong> that send calls to someone else</li>
+        </ul>
+        <p class="trust">Free. No call needed. Results by email in 2 to 4 hours.</p>
       </div>
       <div class="form-card" id="request">
         <div class="form-head">
           <h2>Get my free audit</h2>
-          <p>Takes about a minute. We only test public pages of your website.</p>
+          <p>Takes about a minute. Your business name and city are enough.</p>
         </div>
         <div class="form-body">
           <iframe src="https://link.getnoticedai.com/widget/form/c56eRWcZ7FEkA48mgbst" id="inline-c56eRWcZ7FEkA48mgbst" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-trigger-value="" data-activation-type="alwaysActivated" data-activation-value="" data-deactivation-type="neverDeactivate" data-deactivation-value="" data-form-name="Free Audit Request (getnoticedai.com/audit)" data-layout-iframe-id="inline-c56eRWcZ7FEkA48mgbst" data-form-id="c56eRWcZ7FEkA48mgbst" title="Free audit request form"></iframe>
@@ -336,12 +362,25 @@ src="https://www.facebook.com/tr?id=151296705452066&ev=PageView&noscript=1"
     </div>
   </section>
 
+  <section class="also" aria-labelledby="also-h">
+    <div class="wrap">
+      <h2 id="also-h">We also check your website and AI search</h2>
+      <p class="sub">Your audit also looks at the website problems that can cost you calls after someone finds you.</p>
+      <div class="inside" aria-label="Other checks in the free audit">
+        <div class="item"><h3>Mobile and desktop speed</h3><p>Google Lighthouse scores for phones and computers, and how long your main content takes to show up.</p></div>
+        <div class="item"><h3>AI search score</h3><p>A score out of 100 for how easily ChatGPT, Gemini and Perplexity can quote your site.</p></div>
+        <div class="item"><h3>AI crawler check</h3><p>Whether GPTBot, ClaudeBot, PerplexityBot and OAI-SearchBot can read your homepage.</p></div>
+        <div class="item"><h3>Top 3 to 4 revenue leaks</h3><p>The problems most likely costing you calls, ranked and explained in plain English.</p></div>
+      </div>
+    </div>
+  </section>
+
   <section class="steps" aria-labelledby="how-h">
     <div class="wrap">
       <h2 id="how-h">How the free audit works</h2>
       <div class="step-grid">
-        <div class="step"><div class="num">1</div><h3>Fill out the form</h3><p>Tell us who you are, where you work and the website to test.</p></div>
-        <div class="step"><div class="num">2</div><h3>We test your site</h3><p>Google Lighthouse on mobile and desktop, an AI search audit, AI crawler requests and email DNS checks.</p></div>
+        <div class="step"><div class="num">1</div><h3>Fill out the form</h3><p>Tell us your business name and city. Your website or Google Business Profile link is optional.</p></div>
+        <div class="step"><div class="num">2</div><h3>We check how Google shows you</h3><p>We look at your Google Maps visibility, your reviews and your Google Business Profile next to the competitors getting the calls, and we also check your website.</p></div>
         <div class="step"><div class="num">3</div><h3>Your PDF arrives</h3><p>A 1-page diagnosis with your real scores and the top leaks, sent to the email you enter.</p></div>
       </div>
     </div>
