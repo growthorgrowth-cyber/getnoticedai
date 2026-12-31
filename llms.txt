@@ -1,6 +1,6 @@
 # Get Noticed AI
 
-> Get Noticed AI helps local service businesses across the United States get found on Google Maps, Google Search, and AI answer engines (ChatGPT, Perplexity, Claude, Gemini, Grok, Google AI Overviews). Based in Palm Beach Gardens, Florida, Get Noticed AI offers free website audits, technical fix roadmaps, one-time implementation sprints, automated Google Business Profile management through Nova, and managed lead follow-up through Command.
+> Get Noticed AI helps local service businesses across the United States get found on Google Maps, Google Search, and AI answer engines (ChatGPT, Perplexity, Claude, Gemini, Grok, Google AI Overviews). Based in Palm Beach Gardens, Florida, Get Noticed AI offers free Google visibility audits, technical fix roadmaps, one-time implementation sprints, automated Google Business Profile management through Nova, and managed lead follow-up through Command.
 
 ## Core Benefits and Services
 
@@ -18,7 +18,7 @@ US local service businesses: HVAC, plumbing, roofing, electrical, water damage r
 
 ## Transparent Offers and Pricing
 
-- **Free Website and AI Search Audit ($0)**: 1-page PDF showing mobile/desktop speed, AI search score, AI crawler access, plus the top 3 to 4 leaks costing calls. Request at https://getnoticedai.com/audit/
+- **Free Google Visibility Audit ($0)**: Free 1-page PDF Google visibility audit showing where your business ranks on Google Maps compared with the competitors above it, your review count and rating compared with the top 3, and gaps in your Google Business Profile. It also checks your website (mobile and desktop speed, AI search score, and AI crawler access) and lists the top 3 to 4 leaks costing you calls. Free. No call needed. Results by email in 2 to 4 hours. Your website link is optional. Request at https://getnoticedai.com/audit/
 - **Deep-Dive Fix Roadmap ($97)**: Prioritized P0, P1, P2 fix plan. Includes custom files built from your site (llms.txt, JSON-LD schema, robots.txt snippet, title/meta/H1 rewrites, local FAQs, speed steps, email auth steps). Order at https://link.getnoticedai.com/payment-link/6b248eafa17ab0498e057263
 - **Fix Sprint ($1,500 flat fee)**: Our team implements every P0, P1, P2 website and AI search fix from the roadmap. Backed by the 90-Day Visibility Guarantee.
 - **Growth Plan ($497/month)**: Full Google Business Profile optimization, automated review requests with brand-voice replies, scheduled Google posts/photos/offers/videos, monthly 10-keyword ranking reports, plus 90-Day Visibility Guarantee. Monthly billing has a $248.50 setup fee ($745.50 first payment). Yearly billing is $4,970/year (2 months free, no setup fee).
@@ -35,7 +35,7 @@ Every plan and the $1,500 Fix Sprint include the 90-Day Visibility Guarantee. At
 ## Key Pages
 
 - [Get Noticed AI Home](https://getnoticedai.com/): Overview, Nova automation, client Google Maps grids, revenue calculator, pricing, FAQs.
-- [Free Website and AI Search Audit](https://getnoticedai.com/audit/): Free 1-page PDF audit of website speed, AI search readiness, crawler access.
+- [Free Google Visibility Audit](https://getnoticedai.com/audit/): Free 1-page PDF Google visibility audit showing where your business ranks on Google Maps compared with the competitors above it, your review count and rating compared with the top 3, and gaps in your Google Business Profile. It also checks your website (mobile and desktop speed, AI search score, and AI crawler access) and lists the top 3 to 4 leaks costing you calls. Free. No call needed. Results by email in 2 to 4 hours. Your website link is optional.
 - [Get Noticed AI Command](https://getnoticedai.com/command/): Managed missed-call response, booking, follow-up, local visibility.
 - [Complete AI Reference (llms-full.txt)](https://getnoticedai.com/llms-full.txt): Full documentation of services, pricing, comparisons, Q&A.
 - [Resources Hub](https://getnoticedai.com/resources/): Comparisons, industry playbooks, lead follow-up guides.
