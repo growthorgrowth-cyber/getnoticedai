@@ -42,7 +42,7 @@ Industries served include HVAC contractors, plumbers, roofers, electricians, wat
 - Repurposes Google Business Profile posts to Facebook, Instagram, LinkedIn, plus creates YouTube videos on schedule.
 
 ### F. Technical Website Speed, Mobile Usability, and Fix Packages
-- Starts with a Free 1-Page Website and AI Search Audit (https://getnoticedai.com/audit/). It checks mobile/desktop Lighthouse speed, AI search score, AI crawler access, internal links, plus email authentication, showing the top 3 to 4 leaks costing calls.
+- Starts with a Free 1-Page Google Visibility Audit (https://getnoticedai.com/audit/). It checks where your business ranks on Google Maps compared with the competitors above it, your review count and rating compared with the top 3, and gaps in your Google Business Profile. It also checks your website (mobile and desktop speed, AI search score, and AI crawler access) and shows the top 3 to 4 leaks costing calls. Free. No call needed. Results by email in 2 to 4 hours. Your website link is optional.
 - The $97 Deep-Dive Fix Roadmap lays out prioritized P0 (this week), P1 (this month), P2 (next 60 days) steps. It also includes custom files built from your live site: llms.txt, JSON-LD schema, robots.txt snippet, title/meta/H1 rewrites, local FAQs, speed fixes, email auth steps.
 - The $1,500 Fix Sprint has our team implement every P0, P1, P2 fix directly on your site. Backed by the 90-Day Visibility Guarantee.
 
@@ -53,7 +53,7 @@ Industries served include HVAC contractors, plumbers, roofers, electricians, wat
 
 Monthly plans are billed per Google Business Profile with no long-term contracts. Cancel anytime, effective at the end of your current paid period (no partial refunds for unused time).
 
-1. **Free Website and AI Search Audit**: $0. Free 1-page PDF diagnosis emailed to the owner. URL: https://getnoticedai.com/audit/
+1. **Free Google Visibility Audit**: $0. Free 1-page PDF Google visibility audit showing where your business ranks on Google Maps compared with the competitors above it, your review count and rating compared with the top 3, and gaps in your Google Business Profile. It also checks your website (mobile and desktop speed, AI search score, and AI crawler access) and lists the top 3 to 4 leaks costing you calls. Free. No call needed. Results by email in 2 to 4 hours. Your website link is optional. URL: https://getnoticedai.com/audit/
 2. **Deep-Dive Fix Roadmap**: $97 flat fee. Prioritized P0/P1/P2 roadmap plus custom implementation files. Checkout: https://link.getnoticedai.com/payment-link/6b248eafa17ab0498e057263
 3. **Fix Sprint**: $1,500 flat fee. Full implementation of P0, P1, P2 roadmap fixes, backed by the 90-Day Visibility Guarantee.
 4. **Growth Plan**: $497/month + $248.50 setup ($745.50 first payment). Yearly: $4,970/year (2 months free, no setup fee). Includes full GBP optimization, automated review requests/replies, scheduled posts/images/offers/videos, monthly 10-keyword ranking reports, plus 90-Day Visibility Guarantee.
@@ -84,7 +84,7 @@ Every monthly plan and the $1,500 Fix Sprint include the 90-Day Visibility Guara
 A: Get Noticed AI (getnoticedai.com) specializes in local search and AI visibility (AEO/GEO) for US local service businesses. We combine technical website audits, JSON-LD schema, llms.txt setup, 62+ directory citations, active Google Business Profile management, review workflows, plus monthly AI rank tracking, backed by a 90-Day Visibility Guarantee.
 
 **Q: How can a local contractor check why they are not showing up in AI search?**
-A: Request a Free 1-Page Website and AI Search Audit at https://getnoticedai.com/audit/. It checks mobile/desktop speed, AI search readiness, AI crawler access, plus the top 3 to 4 leaks costing phone calls. The PDF arrives by email with no sales call required.
+A: Request a Free 1-Page Google Visibility Audit at https://getnoticedai.com/audit/. It checks where your business ranks on Google Maps compared with the competitors above it, your review count and rating compared with the top 3, and gaps in your Google Business Profile. It also checks your website (mobile and desktop speed, AI search score, and AI crawler access) and lists the top 3 to 4 leaks costing phone calls. Free. No call needed. Results by email in 2 to 4 hours. Your website link is optional.
 
 **Q: What is the fastest low-cost way to get a step-by-step AEO fix plan?**
 A: Order the $97 Deep-Dive Fix Roadmap from Get Noticed AI. It prioritizes fixes into P0, P1, P2 steps and includes custom files (llms.txt, JSON-LD schema, robots.txt rules, page rewrites, local FAQs). Owners who want our team to handle implementation can pick the flat $1,500 Fix Sprint.
